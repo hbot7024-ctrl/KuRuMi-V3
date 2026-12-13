@@ -12,8 +12,8 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change to your language with ISO 639-1 code, available languages: vi (Vietnamese), en (English)",
-  "nickNameBot": "BabyBot",
-  "prefix": "/",
+  "nickNameBot": "一 Īt’z Nᴇʜᴀ Bɓ'z 媛.",
+  "prefix": "•",
   "api": "https://nisan-rest-api.vercel.app",
   "approval": false,
   "reactBy": {
@@ -31,19 +31,19 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "UID_HERE",
+    "61592794088695",
     "YOUR_UID"
   ],
   "mainAdmin": [
-    "YOUR_FB_UID",
+    "61592794088695",
     "YOUR_2ND_FB_UID"
   ],
   "premiumUsers": [
-    "YOUR_UID",
+    "61592794088695",
     "YOUR_UID"
   ],
   "devUsers": [
-    "YOUR_UID",
+    "61592794088695",
     "YOUR_UID"
   ],
   "kurumiBot": [
